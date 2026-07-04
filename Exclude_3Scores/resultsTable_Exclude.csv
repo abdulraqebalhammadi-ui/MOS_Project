@@ -1,0 +1,13 @@
+Session: untitled,,,,,,,,,,,
+Training Data: celcom_maxis_digi_clean    Observations: 1136,,,,,,,,,,,
+"Predictors: 11    Predictor Names: NetworkType, Carrier, City, CelluarSignalStrength, BitRate, InitialBufferingSuccess, InitialBufferingLatency, TotalReBufferingLatency, StallingRatio, VideoTotalDLRate, VideoE2ERTT",,,,,,,,,,,
+Response Name: mobileVMOS,,,,,,,,,,,
+Validation: 5-fold cross-validation,,,,,,,,,,,
+Test Data: celcom_maxis_digi_clean    Observations: 283,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+Favorite,Model Number,Model Type,Status,RMSE (Validation),MSE (Validation),RSquared (Validation),MAE (Validation),MAE (Test),MSE (Test),RMSE (Test),RSquared (Test)
+0,1,Tree,Tested,0.193356407223685,0.0373867002144515,0.976177042290084,0.0463161723013256,0.0609205424700187,0.031433435888047,0.177294771180785,0.98158250589482
+0,2,SVM,Tested,0.41448014565337,0.171793791140839,0.890532296305937,0.256963617272552,0.282262054607374,0.188593966105391,0.434274067963298,0.889498931284843
+0,3,Ensemble,Tested,0.199086803405407,0.0396355552901831,0.974744062672798,0.143551405371142,0.139292377641869,0.0318060799738532,0.178342591586679,0.981364166090094
+0,4,Neural Network,Tested,0.022461975953648,0.000504540363742262,0.999678504824458,0.00926906877602035,0.00916517329162943,0.000500486541898969,0.022371556537241,0.999706754680972

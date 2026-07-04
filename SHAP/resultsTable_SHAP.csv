@@ -1,0 +1,21 @@
+Session: untitled,,,,,,,,,,,
+Training Data: celcom_maxis_digi_clean    Observations: 1136,,,,,,,,,,,
+"Predictors: 5    Predictor Names: QualityScore, LoadingScore, StallingScore, InitialBufferingLatency, TotalReBufferingLatency",,,,,,,,,,,
+Response Name: mobileVMOS,,,,,,,,,,,
+Validation: 5-fold cross-validation,,,,,,,,,,,
+Test Data: celcom_maxis_digi_clean    Observations: 283,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+Favorite,Model Number,Model Type,Status,RMSE (Validation),MSE (Validation),RSquared (Validation),MAE (Validation),MAE (Test),MSE (Test),RMSE (Test),RSquared (Test)
+0,1,Tree,Tested,0.102404502,0.010486682,0.993331616,0.028339268,0.020332561,0.004950708,0.070361269,0.997115173
+0,2,SVM,Tested,0.323392594,0.10458277,0.933496785,0.254206987,0.513933341,0.323581029,0.568841831,0.811446141
+0,3,Ensemble,Tested,0.147559359,0.021773765,0.986154265,0.124576664,0.116684968,0.018204411,0.134923722,0.98939211
+0,4,Neural Network,Tested,0.009329593,8.70E-05,0.999944651,0.003349739,0.003289715,4.54E-05,0.006737482,0.999973549
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,Model Type,RMSE (Validation),MSE (Validation),MAE (Validation),RSquared (Validation),RMSE (Test),MSE (Test),MAE (Test),RSquared (Test),
+,,Tree,0.102,0.010,0.028,0.993,0.070,0.005,0.020,0.997,
+,,SVM,0.323,0.105,0.254,0.933,0.569,0.324,0.514,0.811,
+,,Ensemble,0.148,0.022,0.125,0.986,0.135,0.018,0.117,0.989,
+,,Neural Network,0.009,0.000,0.003,1.000,0.007,0.000,0.003,1.000,
